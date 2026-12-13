@@ -8,7 +8,7 @@
 
 💫 **About Me**
 
-I am a second-year Computer Science student at IIIT Vadodara with a strong interest in data analysis.  
+I am a third-year Computer Science student at IIIT Vadodara with a strong interest in data analysis.  
 I am currently exploring data analysis workflows and foundational machine learning concepts while continuing to strengthen my problem-solving and software development skills.
 
 I enjoy combining analytical thinking with development, using data-driven approaches alongside modern web technologies to create useful and efficient solutions.  
